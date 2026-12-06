@@ -39,11 +39,37 @@ Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&l
 ![REST
 APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
 
-**Programming & Tools**
+**Programming Languages**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Development Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS
+Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## ☁️ Deployment & DevOps
+
+**Deployment & Hosting**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![GitHub
+Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+**Cloud Database**
+
+![MongoDB
+Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**CI/CD & Automation**
+
+![GitHub
+Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## 🚀 Featured Projects
 
@@ -70,7 +96,7 @@ visualizing budget information.
 
 ## 📈 GitHub Activity
 
-You can explore my public repositories and contribution activity here:
+Explore my public repositories and contribution activity:
 
 [![GitHub
 Profile](https://img.shields.io/badge/View_My_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zahoor-khan178)
