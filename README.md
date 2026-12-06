@@ -12,7 +12,7 @@ Building modern, responsive, and user-focused web applications.
 
 ## 👨‍💻 About Me
 
--   💼 Associated with **Irfan Textiles (Pvt) Ltd**.
+-   💼 Associated with **Famous Brands (Pvt) Ltd**.
 -   💻 Focused on full-stack web development with the **MERN stack**.
 -   🧠 Strengthening problem-solving skills through Data Structures and
     Algorithms.
